@@ -227,15 +227,16 @@
     .coll__grid .cardc__ar-short { display: inline; }
     .coll__grid .cardc__fav { width: 34px; height: 34px; top: 12px; right: 12px; }
     /* Choose Options panel covers the whole card image and lets all sizes scroll (no crop) */
-    .coll__grid .cardc__vpanel { top: 0; display: flex; flex-direction: column; padding: 14px 12px; }
-    .coll__grid .cardc__vpanel-cap { margin-bottom: 8px; }
-    .coll__grid .cardc__vpills { flex: 1 1 auto; overflow-y: auto; -webkit-overflow-scrolling: touch; align-content: flex-start; }
+    .coll__grid .cardc__vpanel { top: 0; display: flex; flex-direction: column; padding: 14px 12px; overflow: hidden; }
+    .coll__grid .cardc__vpanel-cap { margin-bottom: 8px; flex: 0 0 auto; }
+    .coll__grid .cardc__vpills { flex: 1 1 0; min-height: 0; overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; align-content: flex-start; }
     .coll__grid .cardc__vpill { min-width: 44px; padding: 9px 6px; font-size: 10.5px; }
   }
-  /* Tablet / iPad (601–1024px): same full-cover scrollable Choose Options panel as mobile, so every size is reachable instead of being clipped at the top */
+  /* Tablet / iPad (601–1024px): same full-cover scrollable Choose Options panel as mobile, so every size is reachable instead of being clipped. min-height:0 is required for the flex child to actually scroll instead of growing and being clipped. */
   @media (min-width: 601px) and (max-width: 1024px) {
-    .coll__grid .cardc__vpanel { top: 0; display: flex; flex-direction: column; }
-    .coll__grid .cardc__vpills { flex: 1 1 auto; overflow-y: auto; -webkit-overflow-scrolling: touch; align-content: flex-start; }
+    .coll__grid .cardc__vpanel { top: 0; display: flex; flex-direction: column; overflow: hidden; }
+    .coll__grid .cardc__vpanel-cap { flex: 0 0 auto; }
+    .coll__grid .cardc__vpills { flex: 1 1 0; min-height: 0; overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; align-content: flex-start; }
   }
 </style>
 
