@@ -39,7 +39,7 @@ applied to **every** product unless the user overrides them for a specific item.
 | Portrait  | `MAP071`  |
 | Religious | `MAR110`  |
 | Roman     | `MAM066`  |
-| Tree      | `MAT080`  |
+| Tree      | `MAT081`  |
 
 > Update the "Next SKU" value for a category after each product is created so
 > the counter stays accurate across sessions.
