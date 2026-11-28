@@ -28,7 +28,7 @@ applied to **every** product unless the user overrides them for a specific item.
 | Abstract  | `MK029`   |
 | Animal    | `MAA086`  |
 | Bird      | `MB131`   |
-| Flower    | `MF453`   |
+| Flower    | `MF455`   |
 | Food      | `MAD043`  |
 | Geometric | `MAG430`  |
 | Landmark  | `MAL022`  |
