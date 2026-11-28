@@ -25,7 +25,7 @@ applied to **every** product unless the user overrides them for a specific item.
 
 | Category  | Next SKU  |
 |-----------|-----------|
-| Abstract  | `MK027`   |
+| Abstract  | `MK029`   |
 | Animal    | `MAA086`  |
 | Bird      | `MB131`   |
 | Flower    | `MF453`   |
