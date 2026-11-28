@@ -36,7 +36,7 @@ applied to **every** product unless the user overrides them for a specific item.
 | Nautical  | `MAN119`  |
 | Other     | `MAO044`  |
 | Pattern   | `MAC013`  |
-| Portrait  | `MAP069`  |
+| Portrait  | `MAP071`  |
 | Religious | `MAR108`  |
 | Roman     | `MAM066`  |
 | Tree      | `MAT079`  |
