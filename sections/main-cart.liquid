@@ -130,7 +130,7 @@
               <a href="{{ item.url }}" class="cart__line-title">{{ item.product.title }}</a>
               {%- unless item.product.has_only_default_variant -%}<div class="cart__line-variant">{{ item.variant.title }}</div>{%- endunless -%}
               <div class="cart__line-price">{%- assign bf_u = item.original_price | times: 75 | divided_by: 100.0 | round -%}<span class="bf-reg">{{ item.original_price | money }}</span><span class="bf-sale"><s class="bf-was">{{ item.original_price | money }}</s><span class="bf-now">{{ bf_u | money }}</span></span></div>
-              {%- for alloc in item.line_level_discount_allocations -%}<div class="cart__disc">{%- assign bf_t = alloc.discount_application.title | upcase -%}{%- if bf_t contains "BLACKFRIDAY" -%}<span class="cart__disc-tag">25% Off</span>Black Friday{%- else -%}{{ alloc.discount_application.title }}{%- endif -%} · −{{ alloc.amount | money }}</div>{%- endfor -%}
+              {%- for alloc in item.line_level_discount_allocations -%}<div class="cart__disc">{%- assign bf_t = alloc.discount_application.title | upcase -%}{%- if bf_t contains "BLACKFRIDAY" -%}<span class="cart__disc-tag">25% Off</span>Cyber Monday{%- else -%}{{ alloc.discount_application.title }}{%- endif -%} · −{{ alloc.amount | money }}</div>{%- endfor -%}
               <div class="cart__line-controls">
                 <div class="cart__qty">
                   <a href="{{ routes.cart_change_url }}?id={{ item.key }}&quantity={{ item.quantity | minus: 1 }}" class="cart__qty-btn" aria-label="Decrease">−</a>
@@ -153,7 +153,7 @@
       <!-- SUMMARY -->
       <div class="cart__summary">
         <h2 class="cart__summary-title">Order Summary</h2>
-        <div class="cart__bf bf-inline"><span class="cart__bf-badge"><small>Black Friday</small><b>25% Off</b></span><span class="cart__bf-text">Applied automatically to every mosaic in your cart.</span></div>
+        <div class="cart__bf bf-inline"><span class="cart__bf-badge"><small>Cyber Monday</small><b>25% Off</b></span><span class="cart__bf-text">Applied automatically to every mosaic in your cart.</span></div>
         {%- assign bf_save = cart.original_total_price | times: 25 | divided_by: 100.0 | round -%}
         {%- assign bf_total = cart.original_total_price | minus: bf_save -%}
         <div class="cart__summary-row">
@@ -165,7 +165,7 @@
         </div>
         {%- endif -%}
         <div class="bf-only"><div class="cart__summary-row cart__summary-row--disc">
-          <span class="cart__save-label">You save <span class="cart__save-tag">Black&nbsp;Friday&nbsp;25%&nbsp;Off</span></span><span class="cart__summary-disc">−{{ bf_save | money }}</span>
+          <span class="cart__save-label">You save <span class="cart__save-tag">CyberBlack&nbsp;Fridaynbsp;Monday&nbsp;25%&nbsp;Off</span></span><span class="cart__summary-disc">−{{ bf_save | money }}</span>
         </div></div>
         <div class="cart__summary-row cart__summary-row--border">
           <span>Shipping</span><span class="cart__summary-free">Free</span>
