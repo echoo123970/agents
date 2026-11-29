@@ -25,21 +25,21 @@ applied to **every** product unless the user overrides them for a specific item.
 
 | Category  | Next SKU  |
 |-----------|-----------|
-| Abstract  | `MK027`   |
+| Abstract  | `MK029`   |
 | Animal    | `MAA086`  |
-| Bird      | `MB128`   |
-| Flower    | `MF453`   |
+| Bird      | `MB131`   |
+| Flower    | `MF455`   |
 | Food      | `MAD043`  |
 | Geometric | `MAG430`  |
 | Landmark  | `MAL022`  |
-| Landscape | `MAS303`  |
-| Nautical  | `MAN119`  |
+| Landscape | `MAS305`  |
+| Nautical  | `MAN123`  |
 | Other     | `MAO044`  |
 | Pattern   | `MAC013`  |
-| Portrait  | `MAP069`  |
-| Religious | `MAR108`  |
+| Portrait  | `MAP071`  |
+| Religious | `MAR110`  |
 | Roman     | `MAM066`  |
-| Tree      | `MAT079`  |
+| Tree      | `MAT081`  |
 
 > Update the "Next SKU" value for a category after each product is created so
 > the counter stays accurate across sessions.
