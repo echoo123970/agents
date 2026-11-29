@@ -33,7 +33,7 @@ applied to **every** product unless the user overrides them for a specific item.
 | Geometric | `MAG430`  |
 | Landmark  | `MAL022`  |
 | Landscape | `MAS305`  |
-| Nautical  | `MAN119`  |
+| Nautical  | `MAN123`  |
 | Other     | `MAO044`  |
 | Pattern   | `MAC013`  |
 | Portrait  | `MAP071`  |
