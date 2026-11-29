@@ -32,7 +32,7 @@ applied to **every** product unless the user overrides them for a specific item.
 | Food      | `MAD043`  |
 | Geometric | `MAG430`  |
 | Landmark  | `MAL022`  |
-| Landscape | `MAS304`  |
+| Landscape | `MAS305`  |
 | Nautical  | `MAN119`  |
 | Other     | `MAO044`  |
 | Pattern   | `MAC013`  |
